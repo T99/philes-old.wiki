@@ -15,3 +15,12 @@ Hydrus is where I got the inspiration for image tagging from. It does a really g
 #### [FileRun - Web Based File Manager](http://www.filerun.com)
 Another program I use on my homelab. FileRun provides an interface very similar to that of Google Drive. It also provides file and folder uploading options, which is nice. But the main problem with FileRun is that it just doesn't feel polished, despite being a free-limited-demo or paid-premium program. It, much like the last two mentioned programs, just doesn't have some of the capabilities that I'd like it to have.
 
+***
+
+#### [Everything](https://www.voidtools.com)
+A Windows file indexing program that allows near-instant filename searching of a LOT of files. Very small usage of system resources, yet super effective. Snappy! However, Everything is quite barebones - and it doesn't claim to be anything more than it is. Although it does have quite a nice HTTP in-browser interface.
+
+***
+
+#### [Agent Ransack/Filelocator](https://www.mythicsoft.com/agentransack/)
+A more in-depth file _content_ searcher, allowing in-file searching of plaintext and MS Word documents. In many ways, a lot like Everything, but not quite as resource-efficient or as fast. Agent Ransack is the free version of Filelocator Pro (Agent Ransack is a rebranded Filelocator Lite).
